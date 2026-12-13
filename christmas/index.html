@@ -21,7 +21,7 @@
 @media(max-width:849px),(max-aspect-ratio:5/4){.modal:not(.finale){align-items:end;padding:12px 16px max(18px,env(safe-area-inset-bottom))}.modal:not(.finale) .memory{margin:0 auto;max-height:72dvh}.modal:not(.finale) .memory img{height:min(35dvh,340px)}}
 @media(max-height:520px){.modal .memory{padding:10px 14px}.modal .memory img{height:36dvh;margin-bottom:5px}.memory h2{font-size:23px}.memory p{font-size:11px}.memory nav{margin-top:5px}.memory-progress{margin-top:6px}}
 @media(prefers-reduced-motion:reduce){.memory img.photo-enter{animation:none}}
-</style></head><body><canvas id="stage" aria-label="互動式金色粒子聖誕樹"></canvas><header class="head"><div class="brand">DECEMBER / 25<small>THE LITTLE THINGS WE KEEP</small></div><div class="actions"><button id="musicToggle" title="播放或暫停聖誕音樂">♫ 播放</button><button id="full">⛶ 全螢幕</button><button id="settings">設定</button></div></header><div class="intro" id="intro"><h1>Christmas with you</h1><p>每一個有你的瞬間 都值得收藏</p></div><video id="preview" playsinline muted hidden></video><div class="count" id="count"><strong id="digit">3</strong><span>MAKE A WISH</span></div><footer class="bottom"><div class="status"><i class="dot" id="dot"></i><span id="status" role="status">手動模式 · 可拖曳旋轉</span></div><div class="controls"><button class="primary" id="camera">啟用手勢</button><button id="gather">✦ 聚合</button><button id="scatter">❋ 散開</button><button id="photos">▧ 回憶</button><button id="countdown">3 · 2 · 1</button></div><div class="help">握拳聚合 · 張開手掌散開 · 拇指食指捏合約 0.3 秒看照片 · 比出 3 → 2 → 1 開啟彩蛋</div></footer><aside class="panel" id="panel" hidden><div class="flex"><h2>你的聖誕回憶</h2><button id="closeSettings">關閉</button></div><p>上傳的素材僅在目前網頁的記憶體中使用。關閉或重新整理頁面後需重新選擇。</p><label for="upload">一般回憶照片（最多 30 張）</label><input type="file" id="upload" accept="image/*" multiple><div class="thumbs" id="thumbs"></div><button id="clearPhotos" style="margin-top:10px">清空照片</button><div class="line"></div><label for="finalUpload">3 · 2 · 1 專屬彩蛋照片（最多 30 張）</label><input type="file" id="finalUpload" accept="image/*" multiple><div class="thumbs" id="finalThumbs"></div><button id="clearFinal" style="margin-top:10px">清空彩蛋照片</button><p>這組照片只在倒數完成後出現，不會混入一般回憶。兩組照片各自每 3.5 秒自動輪播，亦可暫停。彩蛋前六次完整輪播期間，握拳不會中斷；不足六張時循環播放。</p><label for="name">彩蛋標題</label><input id="name" type="text" maxlength="80" value="Merry Christmas ♡"><label for="message">想對對方說的話</label><textarea id="message" maxlength="500">和你一起的回憶，都是最好的禮物。</textarea><div class="line"></div><label for="music">背景音樂（預設 Jingle Bells 鈴鐺版）</label><input id="music" type="file" accept="audio/*"><p>內建聖誕鈴鐺音樂，亦可上傳自己的歌曲。預設開啟音樂；若瀏覽器阻擋自動播放，第一次觸碰畫面時開始播放。</p><div class="line"></div><label class="preview-option"><input type="checkbox" id="showPreview"> 顯示攝影機小視窗</label><p>隱藏預覽不會關閉攝影機，手勢仍可辨識。</p><button class="primary" id="done">完成設定</button></aside><div class="modal" id="modal" hidden><div class="memory"><button class="close" id="closeMemory" aria-label="關閉照片">✕</button><img id="memoryImg" alt="你的回憶" hidden><h2 id="memoryTitle">Merry Christmas ♡</h2><p id="memoryText"></p><nav><button id="prev">‹ 上一張</button><span id="photoIndex"></span><button id="next">下一張 ›</button><button id="slideToggle" aria-pressed="true">Ⅱ 暫停輪播</button></nav><div id="slideProgress" class="memory-progress" hidden><i id="slideBar"></i></div><p id="finalProtection" hidden style="font-size:11px;color:#cdb990;margin:8px 0 0" role="status"></p></div></div><div id="notice" role="status" hidden></div><audio id="audio" loop autoplay playsinline></audio>
+</style></head><body><canvas id="stage" aria-label="互動式金色粒子聖誕樹"></canvas><header class="head"><div class="brand">DECEMBER / 25<small>THE LITTLE THINGS WE KEEP</small></div><div class="actions"><button id="musicToggle" title="播放或暫停聖誕音樂">♫ 播放</button><button id="full">⛶ 全螢幕</button><button id="settings">設定</button></div></header><div class="intro" id="intro"><h1>Christmas with you</h1><p>每一個有你的瞬間 都值得收藏</p></div><video id="preview" playsinline muted hidden></video><div class="count" id="count"><strong id="digit">3</strong><span>MAKE A WISH</span></div><footer class="bottom"><div class="status"><i class="dot" id="dot"></i><span id="status" role="status">手動模式 · 可拖曳旋轉</span></div><div class="controls"><button class="primary" id="camera">啟用手勢</button><button id="gather">✦ 聚合</button><button id="scatter">❋ 散開</button><button id="photos">▧ 回憶</button><button id="countdown">3 · 2 · 1</button></div><div class="help">握拳聚合 · 張開手掌散開 · 拇指食指捏合約 0.3 秒看照片 · 比出 3 → 2 → 1 開啟彩蛋</div></footer><aside class="panel" id="panel" hidden><div class="flex"><h2>你的聖誕回憶</h2><button id="closeSettings">關閉</button></div><p>照片會自動儲存在這個瀏覽器內，重新開啟時自動載入。照片不會上傳到網站伺服器。清除網站資料、無痕模式或換裝置可能需要重新上傳。自訂音訊仍需重新選擇。</p><label for="upload">一般回憶照片（最多 30 張）</label><input type="file" id="upload" accept="image/*" multiple><div class="thumbs" id="thumbs"></div><p id="photoStorage" role="status" style="margin:6px 0">正在讀取本機相簿…</p><button id="clearPhotos" style="margin-top:10px">清空照片</button><div class="line"></div><label for="finalUpload">3 · 2 · 1 專屬彩蛋照片（最多 30 張）</label><input type="file" id="finalUpload" accept="image/*" multiple><div class="thumbs" id="finalThumbs"></div><p id="finalStorage" role="status" style="margin:6px 0">正在讀取本機相簿…</p><button id="clearFinal" style="margin-top:10px">清空彩蛋照片</button><p>這組照片只在倒數完成後出現，不會混入一般回憶。兩組照片各自每 3.5 秒自動輪播，亦可暫停。彩蛋前六次完整輪播期間，握拳不會中斷；不足六張時循環播放。</p><label for="name">彩蛋標題</label><input id="name" type="text" maxlength="80" value="Merry Christmas ♡"><label for="message">想對對方說的話</label><textarea id="message" maxlength="500">和你一起的回憶，都是最好的禮物。</textarea><div class="line"></div><label for="music">背景音樂（預設 Jingle Bells 鈴鐺版）</label><input id="music" type="file" accept="audio/*"><p>內建聖誕鈴鐺音樂，亦可上傳自己的歌曲。預設開啟音樂；若瀏覽器阻擋自動播放，第一次觸碰畫面時開始播放。</p><div class="line"></div><label class="preview-option"><input type="checkbox" id="showPreview"> 顯示攝影機小視窗</label><p>隱藏預覽不會關閉攝影機，手勢仍可辨識。</p><button class="primary" id="done">完成設定</button></aside><div class="modal" id="modal" hidden><div class="memory"><button class="close" id="closeMemory" aria-label="關閉照片">✕</button><img id="memoryImg" alt="你的回憶" hidden><h2 id="memoryTitle">Merry Christmas ♡</h2><p id="memoryText"></p><nav><button id="prev">‹ 上一張</button><span id="photoIndex"></span><button id="next">下一張 ›</button><button id="slideToggle" aria-pressed="true">Ⅱ 暫停輪播</button></nav><div id="slideProgress" class="memory-progress" hidden><i id="slideBar"></i></div><p id="finalProtection" hidden style="font-size:11px;color:#cdb990;margin:8px 0 0" role="status"></p></div></div><div id="notice" role="status" hidden></div><audio id="audio" loop autoplay playsinline></audio>
 <script type="module">
 const $=id=>document.getElementById(id), canvas=$('stage'), ctx=canvas.getContext('2d');let W,H,D,cx,cy,scale;const TAU=Math.PI*2, rand=(a,b)=>a+Math.random()*(b-a), clamp=(v,a,b)=>Math.max(a,Math.min(b,v));let angle=0,turn=0,spread=0,targetSpread=0,mode='tree',photoList=[],finalList=[],photoHits=[],photoAt=0,finalAt=0,modalFinal=false,finalCompleted=0,slideTimer=null,slidePlaying=true,memoryReturnMode='scatter',drag=null,noticeTimer,animationId,stream=null,landmarker=null,loading=false,lastFrame=-1,lastDetect=0,gestureCandidate='',gestureSince=0,lastGesture='',lastHandX=null,sequence=0,seqDeadline=0,autoRun=false,autoToken=0,loadingPhotos=0,loadingFinal=0,musicURL='',defaultMusicURL='',musicTouched=false,pinchHeld=false,pinchCooldownUntil=0,pinchLatched=false,pinchReleaseSince=null;
 const palette=['#f8d68b','#ffedbf','#eab05e','#bc8737','#fff7dc','#cfa05d','#86a48b'];const particles=[];const countN=innerWidth<650?1750:3400;
@@ -62,10 +62,78 @@ function finale(){resetSeq();shape('scatter',true);openMemory(0,true);status('Me
 function manualCount(){if(autoRun)return;resetSeq();autoRun=true;let token=++autoToken,n=3;shape('scatter',true);setDigit(n);status('許個願吧');let timer=setInterval(()=>{if(token!==autoToken){clearInterval(timer);return;}if(--n>0)setDigit(n);else{clearInterval(timer);autoRun=false;finale();}},1000);}
 $('gather').onclick=()=>{resetSeq();shape('tree')};$('scatter').onclick=()=>{resetSeq();shape('scatter')};$('photos').onclick=()=>{shape('scatter');openMemory(photoAt)};$('countdown').onclick=manualCount;$('settings').onclick=()=>$('panel').hidden=!$('panel').hidden;$('closeSettings').onclick=$('done').onclick=()=>$('panel').hidden=true;$('closeMemory').onclick=closeMemory;$('modal').onclick=e=>{if(e.target===$('modal'))closeMemory()};$('prev').onclick=()=>stepMemory(-1);$('next').onclick=()=>stepMemory(1);
 $('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else tell('此瀏覽器不支援全螢幕，仍可正常操作');}catch{tell('無法切換全螢幕，仍可正常操作')}};
+
+/* Store only compressed photo blobs locally; never upload albums. */
+const ALBUM_DB='christmas-memories-local-v1', ALBUM_STORE='albums';
+let albumDbPromise=null;
+const albumWrites={memory:Promise.resolve(),finale:Promise.resolve()};
+const albumKey=final=>final?'finale':'memory';
+const albumVersion=final=>final?loadingFinal:loadingPhotos;
+function albumStatus(final,msg){$(final?'finalStorage':'photoStorage').textContent=msg;}
+function albumDb(){
+ if(albumDbPromise)return albumDbPromise;
+ albumDbPromise=new Promise((resolve,reject)=>{
+   if(!window.indexedDB){reject(Error('IndexedDB unavailable'));return;}
+   const req=indexedDB.open(ALBUM_DB,1);
+   req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains(ALBUM_STORE))req.result.createObjectStore(ALBUM_STORE);};
+   req.onsuccess=()=>{const db=req.result;db.onversionchange=()=>{db.close();albumDbPromise=null;};resolve(db);};
+   req.onerror=()=>reject(req.error||Error('Storage unavailable'));
+   req.onblocked=()=>reject(Error('Storage blocked'));
+ }).catch(err=>{albumDbPromise=null;throw err;});
+ return albumDbPromise;
+}
+async function readAlbum(final){
+ const db=await albumDb();
+ return new Promise((resolve,reject)=>{
+   const tx=db.transaction(ALBUM_STORE,'readonly'),req=tx.objectStore(ALBUM_STORE).get(albumKey(final));
+   req.onsuccess=()=>resolve(Array.isArray(req.result)?req.result:[]);
+   req.onerror=()=>reject(req.error||Error('Read failed'));
+   tx.onabort=()=>reject(tx.error||Error('Read aborted'));
+ });
+}
+async function writeAlbum(final,blobs){
+ const db=await albumDb();
+ return new Promise((resolve,reject)=>{
+   const tx=db.transaction(ALBUM_STORE,'readwrite'),store=tx.objectStore(ALBUM_STORE);
+   if(blobs.length)store.put(blobs,albumKey(final));else store.delete(albumKey(final));
+   tx.oncomplete=()=>resolve();
+   tx.onerror=tx.onabort=()=>reject(tx.error||Error('Save failed'));
+ });
+}
+function persistAlbum(final,list,token){
+ const key=albumKey(final),blobs=list.map(p=>p.blob);
+ albumStatus(final,'正在儲存至此瀏覽器…');
+ albumWrites[key]=albumWrites[key].catch(()=>{}).then(()=>writeAlbum(final,blobs)).then(()=>{
+   if(token===albumVersion(final))albumStatus(final,blobs.length?'已儲存 '+blobs.length+' 張 · 下次自動載入':'已清除本機儲存的照片');
+ }).catch(err=>{
+   console.warn('Local album save failed',err);
+   if(token===albumVersion(final)){albumStatus(final,'本機儲存失敗 · 重新開啟可能仍顯示舊照片或需重傳');tell('照片本機儲存失敗，請確認瀏覽器儲存空間與權限');}
+ });
+}
+async function restoreAlbum(final){
+ const token=albumVersion(final);
+ try{
+   const blobs=await readAlbum(final);
+   if(token!==albumVersion(final))return;
+   const items=await Promise.all(blobs.slice(0,30).map(async blob=>{
+     if(!(blob instanceof Blob))return null;
+     const url=URL.createObjectURL(blob),img=new Image();
+     try{img.src=url;await img.decode();return {url,img,blob};}catch{URL.revokeObjectURL(url);return null;}
+   }));
+   if(token!==albumVersion(final)){items.filter(Boolean).forEach(p=>URL.revokeObjectURL(p.url));return;}
+   const good=items.filter(Boolean),old=final?finalList:photoList;
+   old.forEach(p=>URL.revokeObjectURL(p.url));
+   if(final){finalList=good;finalAt=0;}else{photoList=good;photoAt=0;}
+   refreshThumbs(final);
+   if(!$('modal').hidden&&modalFinal===final)updateMemory();
+   albumStatus(final,good.length?'已自動載入 '+good.length+' 張本機照片'+(good.length!==blobs.length?' · 部分照片無法讀取':''):blobs.length?'已儲存的照片無法讀取，請重新選擇':'尚未儲存照片');
+ }catch(err){console.warn('Local album restore failed',err);if(token===albumVersion(final))albumStatus(final,'無法讀取本機相簿 · 可重新上傳');}
+}
+
 function refreshThumbs(final=false){const list=final?finalList:photoList;$(final?'finalThumbs':'thumbs').replaceChildren(...list.map(p=>{let i=document.createElement('img');i.src=p.url;i.alt=final?'彩蛋照片':'回憶照片';return i}));}
-async function loadPhotos(e,final=false){const token=final?++loadingFinal:++loadingPhotos;const files=Array.from(e.target.files).slice(0,30);const newList=await Promise.all(files.map(async f=>{let u=URL.createObjectURL(f),im=new Image();try{im.src=u;await im.decode();const c=document.createElement('canvas'),s=Math.min(1,1200/Math.max(im.width,im.height));c.width=Math.max(1,Math.round(im.width*s));c.height=Math.max(1,Math.round(im.height*s));c.getContext('2d').drawImage(im,0,0,c.width,c.height);const blob=await new Promise(resolve=>c.toBlob(resolve,'image/jpeg',.87));if(!blob)throw Error('圖片轉換失敗');const small=URL.createObjectURL(blob);const img=new Image();img.src=small;try{await img.decode();}catch(err){URL.revokeObjectURL(small);throw err;}URL.revokeObjectURL(u);return {url:small,img};}catch{URL.revokeObjectURL(u);return null;}}));
-if(token!==(final?loadingFinal:loadingPhotos)){newList.filter(Boolean).forEach(p=>URL.revokeObjectURL(p.url));return;}const list=final?finalList:photoList;list.forEach(p=>URL.revokeObjectURL(p.url));const good=newList.filter(Boolean);if(final){finalList=good;finalAt=0;}else{photoList=good;photoAt=0;}refreshThumbs(final);if(!$('modal').hidden&&modalFinal===final)updateMemory();tell(`已加入 ${good.length} 張${final?'彩蛋':'回憶'}照片${files.length!==good.length?'，部分格式無法讀取':''}`);}
-function clearPhotos(final=false){if(final){++loadingFinal;finalList.forEach(p=>URL.revokeObjectURL(p.url));finalList=[];finalAt=0;}else{++loadingPhotos;photoList.forEach(p=>URL.revokeObjectURL(p.url));photoList=[];photoAt=0;}$(final?'finalUpload':'upload').value='';refreshThumbs(final);if(!$('modal').hidden&&modalFinal===final)updateMemory();tell(final?'已清空彩蛋照片':'已清空回憶照片');}
+async function loadPhotos(e,final=false){const token=final?++loadingFinal:++loadingPhotos;const files=Array.from(e.target.files).slice(0,30);if(!files.length)return;albumStatus(final,'正在處理照片…');const newList=await Promise.all(files.map(async f=>{let u=URL.createObjectURL(f),im=new Image();try{im.src=u;await im.decode();const c=document.createElement('canvas'),s=Math.min(1,1200/Math.max(im.width,im.height));c.width=Math.max(1,Math.round(im.width*s));c.height=Math.max(1,Math.round(im.height*s));c.getContext('2d').drawImage(im,0,0,c.width,c.height);const blob=await new Promise(resolve=>c.toBlob(resolve,'image/jpeg',.87));if(!blob)throw Error('圖片轉換失敗');const small=URL.createObjectURL(blob);const img=new Image();img.src=small;try{await img.decode();}catch(err){URL.revokeObjectURL(small);throw err;}URL.revokeObjectURL(u);return {url:small,img,blob};}catch{URL.revokeObjectURL(u);return null;}}));
+if(token!==(final?loadingFinal:loadingPhotos)){newList.filter(Boolean).forEach(p=>URL.revokeObjectURL(p.url));return;}const good=newList.filter(Boolean);if(!good.length){albumStatus(final,'照片無法讀取 · 保留原本相簿');tell('照片格式無法讀取，原本相簿未變更');return;}const list=final?finalList:photoList;list.forEach(p=>URL.revokeObjectURL(p.url));if(final){finalList=good;finalAt=0;}else{photoList=good;photoAt=0;}refreshThumbs(final);persistAlbum(final,good,token);if(!$('modal').hidden&&modalFinal===final)updateMemory();tell(`已加入 ${good.length} 張${final?'彩蛋':'回憶'}照片${files.length!==good.length?'，部分格式無法讀取':''}`);}
+function clearPhotos(final=false){if(final){++loadingFinal;finalList.forEach(p=>URL.revokeObjectURL(p.url));finalList=[];finalAt=0;}else{++loadingPhotos;photoList.forEach(p=>URL.revokeObjectURL(p.url));photoList=[];photoAt=0;}$(final?'finalUpload':'upload').value='';refreshThumbs(final);persistAlbum(final,[],albumVersion(final));if(!$('modal').hidden&&modalFinal===final)updateMemory();tell(final?'已清空彩蛋照片':'已清空回憶照片');}
 $('upload').onchange=e=>loadPhotos(e);$('finalUpload').onchange=e=>loadPhotos(e,true);$('clearPhotos').onclick=()=>clearPhotos();$('clearFinal').onclick=()=>clearPhotos(true);
 // Original synthesized instrumental arrangement of the public-domain Jingle Bells melody.
 function defaultMusic(){
@@ -134,5 +202,5 @@ function detect(t){if(!stream)return;requestAnimationFrame(detect);if(sequence&&
 const previewOption=$('showPreview');previewOption.checked=false;function syncPreview(){$('preview').classList.toggle('preview-off',!previewOption.checked);}previewOption.onchange=syncPreview;syncPreview();
 $('camera').onclick=startCamera;
 function autoMusic(e){if(musicTouched||!$('audio').paused||e?.target?.closest?.('#musicToggle,#music'))return;playMusic(true);}
-document.addEventListener('click',autoMusic,true);document.addEventListener('keydown',autoMusic,true);playMusic(true);startCamera();addEventListener('pagehide',()=>{stream?.getTracks().forEach(t=>t.stop());});
+document.addEventListener('click',autoMusic,true);document.addEventListener('keydown',autoMusic,true);playMusic(true);restoreAlbum(false);restoreAlbum(true);startCamera();addEventListener('pagehide',()=>{stream?.getTracks().forEach(t=>t.stop());});
 </script></body></html>
